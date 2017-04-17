@@ -20,6 +20,7 @@ R is available from http://www.r-project.org/.
 
 # Downloading and installing the ibm spss statistics r Configuration extension
 1. Start the IBM SPSS Statistics client on your workstation, and then open the Extension Hub dialog (located under the “Extensions” menu).
+![](https://github.com/IBMPredictiveAnalytics/R_Essentials_Statistics/blob/master/resources/pic1.png)
 2. Select “STATS R[xx] CONFIGURATION” from the “extensions” list. After installation, the “R[x.x] Configuration” menu item displays under the “Extensions” menu.
 
 # Configuring IBM SPSS Statistics – Integration plug-in for R
