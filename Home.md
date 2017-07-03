@@ -4,7 +4,7 @@ IBM SPSS Statistics - Integration Plug-in for R provides the tools that are requ
 ## Important:
 * Internet access is required for installing the IBM SPSS Statistics R Configuration Extension.
 * The IBM SPSS Statistics R Configuration Extension requires a compatible R version.
-* If you are configuring the same R installation to work with different SPSS Statistics applications or  versions. The last configured SPSS Statistics application or version will take effect.
+* If you are configuring the same R installation to work with different SPSS Statistics applications or versions. The last configured SPSS Statistics application or version will take effect.
 
 # Installing ibm spss statistics
 The IBM SPSS Statistics R Configuration Extension is designed for the following applications:
