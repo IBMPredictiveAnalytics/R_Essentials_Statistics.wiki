@@ -43,14 +43,15 @@ For Statistics Server user, you need to install this Extension using Installextb
 
 1. Download IBM SPSS Statistics R Configuration Extension from this Github repository
 2. Using Installextbundles script to install it on your server
-
+```
 C:\Program Files\IBM\SPSS\StatisticsServer\25> Installextbundles.bat –statssrv –download yes –source C:\temp\STATS_R33_CONFIGURATION.spe
+``` 
 
 3. Configuring IBM SPSS Statistics – Integration plug-in for R
-
+```
 C:\Program Files\IBM\SPSS\StatisticsServer\25>statisticsb.exe  
-STATISTICS>STATS R33 CONFIGURATION R_HOME=“C:\Program Files\R\R-3.3.3”
-
+STATISTICS>STATS R33 CONFIGURATION R_HOME=“C:\Program Files\R\R-3.3.3”.
+```
 
 # Post installlation notes
 You can start developing R immediately after installing IBM SPSS Statistics - Integration Plug-in for R. The IBM SPSS Statistics help system topic “Integration Plug-in for R” provides comprehensive plug-in documentation. The help system tutorials also provide information on working with R. 
