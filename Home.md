@@ -48,7 +48,7 @@ C:\Program Files\IBM\SPSS\StatisticsServer\25> Installextbundles.bat –statssrv
 
 3. Configuring IBM SPSS Statistics – Integration plug-in for R
 
-C:\Program Files\IBM\SPSS\StatisticsServer\25>statisticsb.exe
+C:\Program Files\IBM\SPSS\StatisticsServer\25>statisticsb.exe  
 STATISTICS>STATS R33 CONFIGURATION R_HOME=“C:\Program Files\R\R-3.3.3”
 
 
