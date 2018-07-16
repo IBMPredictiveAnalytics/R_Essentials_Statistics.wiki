@@ -18,7 +18,7 @@ The IBM SPSS Statistics R Configuration Extension components work with any valid
 If you have not already done so, follow the instructions provided with the IBM SPSS Statistics software and install the application on the same workstation where you will install the IBM SPSS Statistics R Configuration Extension. 
 
 # Downloading and installing R
-The IBM SPSS Statistics R Configuration Extension requires a compatible R version. For example, the STATS R33 CONFIGURATION requires R version 3.3. Install the appropriate R version on the same workstation where you will install the IBM SPSS Statistics R Configuration Extension. 
+The IBM SPSS Statistics R Configuration Extension requires a compatible R version. For example, the STATS R33 CONFIGURATION requires R version 3.3. Install the appropriate R version on the same workstation where you will install the IBM SPSS Statistics R Configuration Extension. The STATS R33 CONFIGURATION works with Statistics version 25 and its packs. If you want to use R Plugin with the latest Statistics Subscription, you need to install STATS R35 CONFIGURATION. 
 R is available from http://www.r-project.org/.
 
 # Downloading and installing the ibm spss statistics r Configuration extension
