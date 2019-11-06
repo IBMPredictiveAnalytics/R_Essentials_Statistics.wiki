@@ -1,5 +1,5 @@
 # Overview
-IBM SPSS Statistics - Integration Plug-in for R provides the tools that are required to develop custom R scripts. Starting with IBM SPSS Statistics Subscription and version 25, the application provides the IBM SPSS Statistics R Configuration Extension to assist with the installation of IBM SPSS Statistics - Integration Plug-in for R.
+IBM SPSS Statistics - Integration Plug-in for R provides the tools that are required to develop custom R scripts. Starting with IBM SPSS Statistics Subscription and version 25, 26, the application provides the IBM SPSS Statistics R Configuration Extension to assist with the installation of IBM SPSS Statistics - Integration Plug-in for R.
 
 ## Important:
 * Internet access is required for installing the IBM SPSS Statistics R Configuration Extension.
@@ -18,7 +18,7 @@ The IBM SPSS Statistics R Configuration Extension components work with any valid
 If you have not already done so, follow the instructions provided with the IBM SPSS Statistics software and install the application on the same workstation where you will install the IBM SPSS Statistics R Configuration Extension. 
 
 # Downloading and installing R
-The IBM SPSS Statistics R Configuration Extension requires a compatible R version. For example, the STATS R33 CONFIGURATION requires R version 3.3. Install the appropriate R version on the same workstation where you will install the IBM SPSS Statistics R Configuration Extension. The STATS R33 CONFIGURATION works with Statistics version 25 and its fix packs. If you want to use R Plugin with the latest Statistics Subscription, you need to install STATS R35 CONFIGURATION. 
+The IBM SPSS Statistics R Configuration Extension requires a compatible R version. For example, the STATS R33 CONFIGURATION requires R version 3.3. Install the appropriate R version on the same workstation where you will install the IBM SPSS Statistics R Configuration Extension. The STATS R33 CONFIGURATION works with Statistics version 25 and its fix packs. If you want to use R Plugin with the latest **Statistics Subscription** and **Statistics version 26**, you need to install **STATS R35 CONFIGURATION**. 
 R is available from http://www.r-project.org/.
 
 # Downloading and installing the ibm spss statistics r Configuration extension
