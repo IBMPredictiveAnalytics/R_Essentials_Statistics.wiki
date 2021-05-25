@@ -1,5 +1,7 @@
 # Overview
-IBM SPSS Statistics - Integration Plug-in for R provides the tools that are required to develop custom R scripts. Starting with IBM SPSS Statistics Subscription and version 25, 26, the application provides the IBM SPSS Statistics R Configuration Extension to assist with the installation of IBM SPSS Statistics - Integration Plug-in for R.
+IBM SPSS Statistics - Integration Plug-in for R provides the tools that are required to develop custom R scripts. Starting with IBM SPSS Statistics Subscription and version 25, 26, the application provides the IBM SPSS Statistics R Configuration Extension to assist with the installation of IBM SPSS Statistics - Integration Plug-in for R. 
+
+Starting with IBM SPSS Statistics 28, the IBM SPSS Statistics R Configuration Extension is no longer provided because the IBM SPSS Statistics - Integration Plug-in for R is automatically installed with IBM SPSS Statistics.
 
 ## Important:
 * Internet access is required for installing the IBM SPSS Statistics R Configuration Extension.
